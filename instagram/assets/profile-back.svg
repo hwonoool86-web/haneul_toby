@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9cc9e8"/>
+      <stop offset="0.55" stop-color="#f6d6b8"/>
+      <stop offset="1" stop-color="#f3b98f"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5d93b8"/>
+      <stop offset="1" stop-color="#3f6f93"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2c3a4e"/>
+      <stop offset="0.5" stop-color="#3a4b63"/>
+      <stop offset="1" stop-color="#2a3749"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b3632"/>
+      <stop offset="1" stop-color="#2a2623"/>
+    </linearGradient>
+  </defs>
+  <!-- background -->
+  <rect width="1080" height="1080" fill="url(#sky)"/>
+  <circle cx="780" cy="560" r="70" fill="#fde7c8" opacity="0.9"/>
+  <path d="M0 640 L120 600 L230 625 L330 585 L430 615 L520 595 L640 620 L760 590 L880 612 L1000 592 L1080 605 L1080 660 L0 660 Z" fill="#7f9db3" opacity="0.7"/>
+  <rect y="650" width="1080" height="430" fill="url(#sea)"/>
+  <path d="M60 720 h140 M300 760 h180 M620 740 h160 M840 780 h170 M140 830 h120" stroke="#cfe3f0" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+  <g transform="translate(540 760) scale(1.28) translate(-540 -700)">
+  <!-- body -->
+  <g>
+    <!-- neck -->
+    <path d="M478 540 Q540 560 602 540 L612 640 L468 640 Z" fill="#d9a57f"/>
+    <path d="M478 600 Q540 615 602 600" stroke="#c48f6a" stroke-width="6" fill="none" opacity="0.6"/>
+    <!-- jacket -->
+    <path d="M150 1080 C160 860 230 720 360 680 Q450 652 470 625 Q540 650 610 625 Q630 652 720 680 C850 720 920 860 930 1080 Z" fill="url(#jacket)"/>
+    <!-- hood/collar -->
+    <path d="M430 660 Q540 700 650 660 Q640 720 540 735 Q440 720 430 660 Z" fill="#46596f"/>
+    <path d="M440 668 Q540 708 640 668" stroke="#2a3749" stroke-width="5" fill="none"/>
+    <!-- back seam and fold shading -->
+    <path d="M540 735 L540 1080" stroke="#263243" stroke-width="5" opacity="0.6"/>
+    <path d="M300 760 C330 860 330 960 315 1080" stroke="#253142" stroke-width="10" fill="none" opacity="0.35"/>
+    <path d="M780 760 C750 860 750 960 765 1080" stroke="#253142" stroke-width="10" fill="none" opacity="0.35"/>
+  </g>
+  <!-- head -->
+  <g>
+    <ellipse cx="434" cy="462" rx="24" ry="38" fill="#d9a57f"/>
+    <ellipse cx="646" cy="462" rx="24" ry="38" fill="#d9a57f"/>
+    <ellipse cx="438" cy="462" rx="11" ry="22" fill="#c48f6a"/>
+    <ellipse cx="642" cy="462" rx="11" ry="22" fill="#c48f6a"/>
+    <ellipse cx="540" cy="440" rx="112" ry="132" fill="#d9a57f"/>
+    <!-- short men's haircut, back view: fuller crown, tapered nape, grey at the sides -->
+    <path d="M430 450 C420 350 462 296 540 292 C618 296 660 350 650 450 C648 478 640 500 628 512 C600 520 575 516 540 522 C505 516 480 520 452 512 C440 500 432 478 430 450 Z" fill="url(#hair)"/>
+    <path d="M452 512 C470 528 505 536 540 536 C575 536 610 528 628 512 C610 522 575 528 540 528 C505 528 470 522 452 512 Z" fill="#6e665f" opacity="0.7"/>
+    <path d="M436 430 C436 470 444 495 456 510" stroke="#8f8882" stroke-width="7" fill="none" opacity="0.3" stroke-linecap="round"/>
+    <path d="M644 430 C644 470 636 495 624 510" stroke="#8f8882" stroke-width="7" fill="none" opacity="0.3" stroke-linecap="round"/>
+    <path d="M540 300 C528 330 520 350 530 372 M540 300 C556 326 566 346 560 370 M500 316 C492 350 492 380 498 410 M582 316 C590 350 590 380 584 410" stroke="#554e48" stroke-width="5" fill="none" opacity="0.7" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>
